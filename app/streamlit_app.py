@@ -48,11 +48,11 @@ with c2:
     method=st.selectbox('Feature-selection method',strategies,format_func=lambda x:METHOD_LABELS[x],
                         index=strategies.index('pafs') if 'pafs' in strategies else 0)
 
-@st.cache_resource
-def get_pipe(path):return joblib.load(path)
-pipe=get_pipe(str(model_files[(classifier,method)]))
-all_features=list(SCHEMAS[profile])
-selected=all_features if method=='full' else [all_features[i] for i in pipe.named_steps['selector'].get_support()]
+@st.cache_resource(show_spinner="Loading trained model...")
+def get_pipe(path):
+    return joblib.load(path)
+
+all_features = list(SCHEMAS[profile])
 
 st.subheader('Fictional test scenarios and input fields')
 preset=st.selectbox('Choose an illustrative case (never used for training)',
@@ -90,6 +90,17 @@ with st.form('patient_values'):
 
 if sent:
     try:
+        with st.spinner("Loading selected model..."):
+            pipe = get_pipe(str(model_files[(classifier, method)]))
+
+            selected = (
+                all_features
+                if method == "full"
+                else [
+                    all_features[i]
+                    for i in pipe.named_steps["selector"].get_support()
+                ]
+            )
         for f in list(values):
             if isinstance(values[f],str):
                 values[f]=float(values[f]) if values[f].strip() else np.nan
@@ -117,6 +128,8 @@ if sent:
                                    'Group':[SCHEMAS[profile][f] for f in selected]}),hide_index=True)
     except ValueError as exc:
         st.error('Please enter valid numeric measurements or leave them blank: '+str(exc))
+    except Exception as exc:
+        st.exception(exc)
 
 st.divider()
 st.subheader('Experimental performance (original held-out records)')
