@@ -1,0 +1,73 @@
+{
+  "profile": "basic",
+  "source_path": "data/raw/PCOS_data_without_infertility.xlsx (not included)",
+  "source_file_sha256": "b663ec9f491be419718e0935eb1c5b6c4923b527282230a73cfc9aca8533f742",
+  "raw_rows": 541,
+  "rows": 541,
+  "train_rows": 432,
+  "test_rows": 109,
+  "duplicate_rows_removed": 0,
+  "unavailable_features": [],
+  "excluded_original_columns": [
+    "Sl. No",
+    "Patient File No.",
+    "Blood Group",
+    "Marraige Status (Yrs)"
+  ],
+  "dataset_kind": "ORIGINAL KOTTARATHIL (VERIFY SOURCE)",
+  "features": [
+    "age_years",
+    "weight_kg",
+    "height_cm",
+    "bmi",
+    "waist_in",
+    "hip_in",
+    "cycle_irregular",
+    "cycle_length_days",
+    "weight_gain",
+    "hair_growth",
+    "skin_darkening",
+    "hair_loss",
+    "pimples",
+    "fast_food",
+    "regular_exercise"
+  ],
+  "domains": {
+    "age_years": "Basic measurements",
+    "weight_kg": "Basic measurements",
+    "height_cm": "Basic measurements",
+    "bmi": "Basic measurements",
+    "waist_in": "Basic measurements",
+    "hip_in": "Basic measurements",
+    "cycle_irregular": "Reproductive history",
+    "cycle_length_days": "Reproductive history",
+    "weight_gain": "Symptoms",
+    "hair_growth": "Symptoms",
+    "skin_darkening": "Symptoms",
+    "hair_loss": "Symptoms",
+    "pimples": "Symptoms",
+    "fast_food": "Lifestyle",
+    "regular_exercise": "Lifestyle"
+  },
+  "k": 8,
+  "beta": 0.3,
+  "gamma": 0.2,
+  "seed": 42,
+  "test_fraction": 0.2,
+  "cv_folds": 5,
+  "classifiers": [
+    "lr",
+    "rf",
+    "xgb"
+  ],
+  "methods": [
+    "full",
+    "mi",
+    "pafs"
+  ],
+  "class_counts": {
+    "0": 364,
+    "1": 177
+  },
+  "limitations": "PCOS retrospective labels; not validated PMOS diagnoses. Ultrasound features may overlap diagnostic criteria; internal validation only; synthetic demos never used in training."
+}

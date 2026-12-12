@@ -1,0 +1,94 @@
+profile,classifier,method,index_original,feature,domain
+basic,lr,full,0,age_years,Basic measurements
+basic,lr,full,1,weight_kg,Basic measurements
+basic,lr,full,2,height_cm,Basic measurements
+basic,lr,full,3,bmi,Basic measurements
+basic,lr,full,4,waist_in,Basic measurements
+basic,lr,full,5,hip_in,Basic measurements
+basic,lr,full,6,cycle_irregular,Reproductive history
+basic,lr,full,7,cycle_length_days,Reproductive history
+basic,lr,full,8,weight_gain,Symptoms
+basic,lr,full,9,hair_growth,Symptoms
+basic,lr,full,10,skin_darkening,Symptoms
+basic,lr,full,11,hair_loss,Symptoms
+basic,lr,full,12,pimples,Symptoms
+basic,lr,full,13,fast_food,Lifestyle
+basic,lr,full,14,regular_exercise,Lifestyle
+basic,lr,mi,5,hip_in,Basic measurements
+basic,lr,mi,6,cycle_irregular,Reproductive history
+basic,lr,mi,7,cycle_length_days,Reproductive history
+basic,lr,mi,8,weight_gain,Symptoms
+basic,lr,mi,9,hair_growth,Symptoms
+basic,lr,mi,10,skin_darkening,Symptoms
+basic,lr,mi,12,pimples,Symptoms
+basic,lr,mi,13,fast_food,Lifestyle
+basic,lr,pafs,5,hip_in,Basic measurements
+basic,lr,pafs,6,cycle_irregular,Reproductive history
+basic,lr,pafs,7,cycle_length_days,Reproductive history
+basic,lr,pafs,8,weight_gain,Symptoms
+basic,lr,pafs,9,hair_growth,Symptoms
+basic,lr,pafs,10,skin_darkening,Symptoms
+basic,lr,pafs,12,pimples,Symptoms
+basic,lr,pafs,13,fast_food,Lifestyle
+basic,rf,full,0,age_years,Basic measurements
+basic,rf,full,1,weight_kg,Basic measurements
+basic,rf,full,2,height_cm,Basic measurements
+basic,rf,full,3,bmi,Basic measurements
+basic,rf,full,4,waist_in,Basic measurements
+basic,rf,full,5,hip_in,Basic measurements
+basic,rf,full,6,cycle_irregular,Reproductive history
+basic,rf,full,7,cycle_length_days,Reproductive history
+basic,rf,full,8,weight_gain,Symptoms
+basic,rf,full,9,hair_growth,Symptoms
+basic,rf,full,10,skin_darkening,Symptoms
+basic,rf,full,11,hair_loss,Symptoms
+basic,rf,full,12,pimples,Symptoms
+basic,rf,full,13,fast_food,Lifestyle
+basic,rf,full,14,regular_exercise,Lifestyle
+basic,rf,mi,5,hip_in,Basic measurements
+basic,rf,mi,6,cycle_irregular,Reproductive history
+basic,rf,mi,7,cycle_length_days,Reproductive history
+basic,rf,mi,8,weight_gain,Symptoms
+basic,rf,mi,9,hair_growth,Symptoms
+basic,rf,mi,10,skin_darkening,Symptoms
+basic,rf,mi,12,pimples,Symptoms
+basic,rf,mi,13,fast_food,Lifestyle
+basic,rf,pafs,5,hip_in,Basic measurements
+basic,rf,pafs,6,cycle_irregular,Reproductive history
+basic,rf,pafs,7,cycle_length_days,Reproductive history
+basic,rf,pafs,8,weight_gain,Symptoms
+basic,rf,pafs,9,hair_growth,Symptoms
+basic,rf,pafs,10,skin_darkening,Symptoms
+basic,rf,pafs,12,pimples,Symptoms
+basic,rf,pafs,13,fast_food,Lifestyle
+basic,xgb,full,0,age_years,Basic measurements
+basic,xgb,full,1,weight_kg,Basic measurements
+basic,xgb,full,2,height_cm,Basic measurements
+basic,xgb,full,3,bmi,Basic measurements
+basic,xgb,full,4,waist_in,Basic measurements
+basic,xgb,full,5,hip_in,Basic measurements
+basic,xgb,full,6,cycle_irregular,Reproductive history
+basic,xgb,full,7,cycle_length_days,Reproductive history
+basic,xgb,full,8,weight_gain,Symptoms
+basic,xgb,full,9,hair_growth,Symptoms
+basic,xgb,full,10,skin_darkening,Symptoms
+basic,xgb,full,11,hair_loss,Symptoms
+basic,xgb,full,12,pimples,Symptoms
+basic,xgb,full,13,fast_food,Lifestyle
+basic,xgb,full,14,regular_exercise,Lifestyle
+basic,xgb,mi,5,hip_in,Basic measurements
+basic,xgb,mi,6,cycle_irregular,Reproductive history
+basic,xgb,mi,7,cycle_length_days,Reproductive history
+basic,xgb,mi,8,weight_gain,Symptoms
+basic,xgb,mi,9,hair_growth,Symptoms
+basic,xgb,mi,10,skin_darkening,Symptoms
+basic,xgb,mi,12,pimples,Symptoms
+basic,xgb,mi,13,fast_food,Lifestyle
+basic,xgb,pafs,5,hip_in,Basic measurements
+basic,xgb,pafs,6,cycle_irregular,Reproductive history
+basic,xgb,pafs,7,cycle_length_days,Reproductive history
+basic,xgb,pafs,8,weight_gain,Symptoms
+basic,xgb,pafs,9,hair_growth,Symptoms
+basic,xgb,pafs,10,skin_darkening,Symptoms
+basic,xgb,pafs,12,pimples,Symptoms
+basic,xgb,pafs,13,fast_food,Lifestyle

@@ -1,0 +1,16 @@
+feature,domain,mean_abs_shap,shap_output_units
+skin_darkening,Symptoms,0.6037923,log-odds
+hair_growth,Symptoms,0.5827565,log-odds
+weight_gain,Symptoms,0.45882356,log-odds
+cycle_length_days,Reproductive history,0.3667203,log-odds
+pimples,Symptoms,0.32689726,log-odds
+age_years,Basic measurements,0.2803721,log-odds
+fast_food,Lifestyle,0.24288116,log-odds
+bmi,Basic measurements,0.18273626,log-odds
+waist_in,Basic measurements,0.16917126,log-odds
+cycle_irregular,Reproductive history,0.15067987,log-odds
+hip_in,Basic measurements,0.14658065,log-odds
+regular_exercise,Lifestyle,0.12000528,log-odds
+weight_kg,Basic measurements,0.1128967,log-odds
+height_cm,Basic measurements,0.10764629,log-odds
+hair_loss,Symptoms,0.064652964,log-odds

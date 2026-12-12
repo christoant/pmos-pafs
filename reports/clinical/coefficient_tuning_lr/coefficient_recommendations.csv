@@ -1,0 +1,3 @@
+profile,classifier,k,beta,gamma,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_auc_mean,cv_domain_coverage_mean,cv_domain_coverage_std,cv_pairwise_redundancy_mean,cv_jaccard_stability_mean,training_n,heldout_test_n,recommendation,f1_tolerance,baseline_grid_max_f1
+clinical,lr,8,0.6,0.1,0.8562658475927878,0.03405223804524271,0.8795566502463054,0.942086916590131,4.0,0.0,0.18785969125089608,0.5595959595959595,432,109,best_cv_f1,0.01,0.8562658475927878
+clinical,lr,8,0.6,0.1,0.8562658475927878,0.03405223804524271,0.8795566502463054,0.942086916590131,4.0,0.0,0.18785969125089608,0.5595959595959595,432,109,coverage_within_f1_tolerance,0.01,0.8562658475927878

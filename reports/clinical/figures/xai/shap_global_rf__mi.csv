@@ -1,0 +1,16 @@
+feature,domain,mean_abs_shap,shap_output_units
+follicle_right,Reproductive and ovarian,0.13465611918648532,probability
+follicle_left,Reproductive and ovarian,0.09785404327251074,probability
+hair_growth,Symptoms and lifestyle,0.058728918651693406,probability
+weight_gain,Symptoms and lifestyle,0.058361092803733944,probability
+skin_darkening,Symptoms and lifestyle,0.05756187502704794,probability
+amh,Hormones and laboratory,0.03603928219349039,probability
+fast_food,Symptoms and lifestyle,0.028275826289561014,probability
+cycle_length_days,Reproductive and ovarian,0.025427286479444252,probability
+cycle_irregular,Reproductive and ovarian,0.02289189187370015,probability
+pimples,Symptoms and lifestyle,0.01853271669689943,probability
+waist_in,Vitals and metabolic,0.011704865413269037,probability
+endometrium_mm,Reproductive and ovarian,0.008919501158628216,probability
+prolactin,Hormones and laboratory,0.008774389487759434,probability
+hip_in,Vitals and metabolic,0.008209666451309971,probability
+waist_hip_ratio,Vitals and metabolic,0.007699875683923215,probability

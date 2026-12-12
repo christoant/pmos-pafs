@@ -1,0 +1,9 @@
+feature,domain,mean_abs_shap,shap_output_units
+skin_darkening,Symptoms,0.10654491594338462,probability
+hair_growth,Symptoms,0.10466068414582669,probability
+weight_gain,Symptoms,0.07965975509357094,probability
+cycle_length_days,Reproductive history,0.06700689407589482,probability
+fast_food,Lifestyle,0.062373554430746055,probability
+cycle_irregular,Reproductive history,0.049787919779812916,probability
+pimples,Symptoms,0.04344123589540867,probability
+hip_in,Basic measurements,0.03794631767818831,probability

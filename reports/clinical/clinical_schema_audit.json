@@ -1,0 +1,17 @@
+{
+  "rows": 541,
+  "source_columns": 44,
+  "eligible_clinical_features": 39,
+  "missing_from_source": [],
+  "excluded_raw_columns": [
+    "Sl. No",
+    "Patient File No.",
+    "Blood Group",
+    "Marraige Status (Yrs)"
+  ],
+  "target_distribution": {
+    "0": 364,
+    "1": 177
+  },
+  "caveat": "Some ultrasound fields overlap diagnostic criteria; NOT an early-screening result."
+}

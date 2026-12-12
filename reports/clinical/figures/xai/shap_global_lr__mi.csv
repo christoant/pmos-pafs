@@ -1,0 +1,16 @@
+feature,domain,mean_abs_shap,shap_output_units
+follicle_right,Reproductive and ovarian,1.3990688553744528,log-odds
+hair_growth,Symptoms and lifestyle,0.6750082362850353,log-odds
+weight_gain,Symptoms and lifestyle,0.5668099342568953,log-odds
+skin_darkening,Symptoms and lifestyle,0.5609664965845269,log-odds
+follicle_left,Reproductive and ovarian,0.5339341142368511,log-odds
+cycle_irregular,Reproductive and ovarian,0.48905758481739126,log-odds
+pimples,Symptoms and lifestyle,0.344622563588824,log-odds
+endometrium_mm,Reproductive and ovarian,0.20535634942675024,log-odds
+amh,Hormones and laboratory,0.19643919706936944,log-odds
+cycle_length_days,Reproductive and ovarian,0.13134005517738984,log-odds
+waist_hip_ratio,Vitals and metabolic,0.09152634500679938,log-odds
+fast_food,Symptoms and lifestyle,0.09073129321238041,log-odds
+waist_in,Vitals and metabolic,0.06710094273766512,log-odds
+hip_in,Vitals and metabolic,0.02379139511607074,log-odds
+prolactin,Hormones and laboratory,0.018653153420438454,log-odds
